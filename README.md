@@ -9,7 +9,7 @@
 <p align="center">
 <a href="https://github.com/jaeminCC/neo-seoul/releases/latest/download/Singularity.zip"><b>Download the map (242 MB, free)</b></a>
 &nbsp;·&nbsp;
-<a href="https://youtu.be/taSoQSubdt4"><b>Watch the film</b></a> (online from 1 January 2027, 14:00 UTC)
+<a href="https://youtu.be/taSoQSubdt4"><b>Watch the film</b></a>
 </p>
 
 The year is 2087. Seoul is the capital of Asia, and one spring night everyone in it vanished. The lights are still on, the trains stand with their doors open, and the ramen is still warm.
